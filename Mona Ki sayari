@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mona Ki Shayari</title>
+<style>
+body {
+  background: linear-gradient(#07152f,#172c59);
+  color: white;
+  text-align: center;
+  font-family: sans-serif;
+  padding: 20px;
+}
+h1 {
+  color: pink;
+}
+.poem {
+  background: #ffffff18;
+  border: 1px solid pink;
+  border-radius: 15px;
+  padding: 20px;
+  margin-top: 25px;
+  line-height: 2;
+  font-size: 20px;
+}
+</style>
+</head>
+<body>
+
+<h1>❤️ Mona Ki Shayari ❤️</h1>
+<p>दिल से लिखे कुछ खूबसूरत एहसास</p>
+
+<div class="poem">
+<h2>एक झलक का इंतज़ार</h2>
+अक्सर उसकी याद मुझे तड़पाती है,<br>
+न जाने कब आएगा, बस यही आस रहती है।<br><br>
+
+हर पल दिल को उसके आने का इंतज़ार रहता है,<br>
+न जाने क्यों उसका ही ख़्याल बार-बार आता है।<br><br>
+
+कितनी नादान हूँ मैं, कितनी नादान हूँ,<br>
+जो उसकी एक झलक के लिए तरसती रहती हूँ।<br><br>
+
+वो शायद अनजान है मेरे इस एहसास से,<br>
+और मैं उसकी एक मुस्कान में पूरी दुनिया ढूँढ़ती हूँ।
+
+</div>
+
+<p>© 2026 Mona Ki Shayari</p>
+
+</body>
+</html>
